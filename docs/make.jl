@@ -9,7 +9,6 @@ makedocs(
     CSetLogic.Parsers,
     CSetLogic.Grounding,
   ],
-  remotes = nothing,
   checkdocs = :exports,
   format = Documenter.HTML(),
   pages = [
