@@ -1,0 +1,10 @@
+.DS_Store
+.vscode/
+
+# Julia
+Manifest.toml
+docs/Manifest.toml
+docs/build/
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
